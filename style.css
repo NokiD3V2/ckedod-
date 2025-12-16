@@ -1,0 +1,29 @@
+h1{
+    color: darkblue;
+}
+*{
+    font-family: "Caveat", cursive;
+}
+.navigation{
+    display: flex;
+justify-content: space-between;
+}
+.navigation img{
+    width: 200px;
+}
+.cards{
+    padding: 0 200px;
+    margin-top: 20px;
+}
+.cards img{
+    width: 300px;
+}
+.video{
+    display: inline-block;
+    margin: 0 auto;
+    border: 1px;
+    transition: all 0.3s ease-in-out;
+}
+.video:hover{
+    transform: rotate(360deg);
+}
